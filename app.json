@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "app-scholar-unificado",
+    "slug": "app-scholar-unificado",
+    "version": "1.0.0",
+    "orientation": "default",
+    "sdkVersion": "54.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-secure-store"
+    ]
+  }
+}

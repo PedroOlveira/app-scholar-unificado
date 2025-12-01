@@ -1,0 +1,23 @@
+A instituição está desenvolvendo um aplicativo mobile utilizando react native no ambiente expo.dev, com integração a um banco de dados postgresql por meio de APIs REST. 
+O sistema tem como objetivo gerenciar o boletem acadêmico dos alunos de cursos de graduação tecnológica, oferecendo funcionalidade de autenticação, cadastros de informações acadêmicas e visualização de boletins.
+
+O aplicativo já conta com:
+* Autenticação de usuários (login e validação);
+* Cadastro de aluno, professores e disciplinas;
+* Consulta e visualização de boletins acadêmicos;
+* Duas APIs principais (Autenticação e Consulta de boletins).
+
+Agora, para evoluir o sistema, preciso criar um novo módulo complementar.
+O módulo deverá ser implementado utilizando react native (expo.dev) no front end, postgresql no armazenamento de dados e APIs REST para comunicação com o back end.
+
+Preciso implementar o módulo conforme os seguintes requisitos:
+Módulo de lançamento de notas pelo professor:
+Este módulo permitirá que os professores autenticados registrem as notas dos alunos diretamente pelo aplicativo.
+
+Requisitos:
+1- Tela de listagem das disciplinas ministradas pelo professor;
+2- Tela de listagem dos alunos vinculados à disciplina selecionada;
+3- Formulário para lançamento ou alteração de notas;
+4- Persistência dos dados no banco postgresql;
+5- Implementação de uma nova API para registro/atualização de notas;
+6- atualização automatica da visulização do boletim após o lançamento.
